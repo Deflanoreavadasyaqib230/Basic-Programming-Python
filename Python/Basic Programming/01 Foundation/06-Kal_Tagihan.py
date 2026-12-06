@@ -26,7 +26,7 @@ jumlah_beli = int(jumlah_beli_teks)
 # 3. Pemrosesan Data (Operasi Matematika)
 total_tagihan = harga_satuan * jumlah_beli
 pajak = total_tagihan * 0.10 # asumsi pajak
-total_bayar = total_tagihan * pajak
+total_bayar = total_tagihan - pajak
 
 # 4. Output dengan f-string formatting
 print("\n--- STRUK PEMBAYARAN ---")
