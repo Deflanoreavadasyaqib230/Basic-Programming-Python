@@ -9,15 +9,13 @@ print("     Pilih Rumus: ")
 print("         1. Gabungan 2 Kejadian"  )
 print("         2. Irisan 2 Kejadian"    )
 print("         3. Komplemen"            )
-print("         4. Teorema Peluang"      )
-print("         5. Teorema Bayes"        )
-str_pilih_rumus = input("     Pilih Rumus (ketik antara 1-5): ")
+str_pilih_rumus = input("     Pilih Rumus (ketik antara 1-3): ")
 print("===================================================")
 
 print()
 
 # ----- Konversi Nilai Inputan Opsi -----
-opt = int(str_pilih_rumus)
+opt = int(str_pilih_rumus) 
 
 if opt == 1:
     # ----- Pengambilan Data (Input) -----
@@ -64,10 +62,10 @@ elif opt == 2:
 
     # ----- Output Hasil Perhitungan -----
     print("---------- Hasil dan Langkah ----------")
-    print( "       P(A n B) = P(A) + P(B) - P(A n B)")
-    print(f"       P(A n B) = {nil_A} + {nil_B} - {nil_I}")
-    print(f"       P(A n B) = {hasil_mid:,.2f} - {nil_I}")
-    print(f"       P(A n B) = {hasil_gabungan:,.2f}")
+    print( "       P(A u B) = P(A) + P(B) - P(A n B)")
+    print(f"       P(A u B) = {nil_A} + {nil_B} - {nil_I}")
+    print(f"       P(A u B) = {hasil_mid:,.2f} - {nil_I}")
+    print(f"       P(A u B) = {hasil_gabungan:,.2f}")
 
 elif opt == 3:
     # ----- Pengambilan Data (Input) -----
@@ -87,14 +85,12 @@ elif opt == 3:
     # ----- Proses Perhitungan Matematika -----
     cari_gabungan = nil_A + nil_B
     komplemen = nil_K - cari_gabungan
-    hasil_mid = nil_A + nil_B
 
     # ----- Output Hasil Perhitungan -----
     print("---------- Hasil dan Langkah ----------")
-    print( "       P(A n B) = P(A) + P(B) - P(A n B)")
-    print(f"       P(A n B) = {nil_A} + {nil_B} - {nil_I}")
-    print(f"       P(A n B) = {hasil_mid:,.2f} - {nil_I}")
-    print(f"       P(A n B) = {hasil_gabungan:,.2f}")
+    print( "       1 - P(A u B) = 1 - P(A u B)")
+    print(f"       1 - P(A u B) = {nil_K} - {cari_gabungan}")
+    print(f"       1 - P(A u B) = {komplemen:,.2f}")
 
 else:
     print("Opsi yang anda pilih tidak valid.")
