@@ -102,3 +102,25 @@ dis = float(input("      Nilai Distributed System                     : "))
 prm = float(input("      Nilai Project Manager                        : "))
 ins = float(input("      Nilai Information System                     : "))
 tec = float(input("      Nilai Technopreneurship                      : "))
+
+print("     Semester 6")
+emb = float(input("      Nilsi Embedded System                        : "))
+num = float(input("      Nilai Numerical Computing                    : "))
+
+
+# ----- Logika Perhitungan -----
+# ----- Deklarasi Jumlah Mata Kuliah Per-Semester -----
+jml_matkul_sem1 = 4
+jml_matkul_sem2 = 5
+jml_matkul_sem3 = 5
+jml_matkul_sem4 = 7 
+jml_matkul_sem5 = 7
+jml_matkul_sem6 = 7
+
+# ----- Operasi Matematika -----
+rata2_sem1 = (bpr + phy + cal + bcm)                            / jml_matkul_sem1
+rata2_sem2 = (dsa + hci + mvs + coa + dis)                      / jml_matkul_sem2
+rata2_sem3 = (prs + dbs + inl + web + ops)                      / jml_matkul_sem3
+rata2_sem4 = (alt + oop + awp + dlc + net + mle + dby)          / jml_matkul_sem4
+rata2_sem5 = (ain + crp + dtm + dis + prm + ins + tec)   / jml_matkul_sem5
+
